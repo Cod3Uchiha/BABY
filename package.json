@@ -1,0 +1,14 @@
+{
+  "name": "baby-developmental-ai",
+  "version": "0.2.0",
+  "private": false,
+  "type": "module",
+  "description": "A tiny developmental-learning experiment by Cod3uchiha",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
