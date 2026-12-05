@@ -8,6 +8,6 @@ export function tokenize(input, minLength = 2) {
   return String(input)
     .toLowerCase()
     .normalize("NFKC")
-    .match(/[\\p{L}\\p{N}']+/gu) ?? []
+    .match(/[\p{L}\p{N}']+/gu) ?? []
     .filter(word => word.length >= minLength && !STOP_WORDS.has(word));
 }
