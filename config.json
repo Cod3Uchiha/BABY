@@ -1,0 +1,12 @@
+{
+  "creator": "Cod3uchiha",
+  "memory": {
+    "maxExperiences": 3000,
+    "maxVocabulary": 5000,
+    "minWordLength": 2,
+    "relationshipThreshold": 3
+  },
+  "world": {
+    "enabled": true
+  }
+}
