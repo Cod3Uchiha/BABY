@@ -1,4 +1,5 @@
-import config from "./config.json" with { type: "json" };
+import fs from "node:fs";
+const config = JSON.parse(fs.readFileSync(new URL("./config.json", import.meta.url), "utf8"));
 import { Learner } from "./src/learner.js";
 import { loadMemory, saveMemory } from "./src/memory.js";
 
